@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "use": "sig",
+      "alg": "RS256",
+      "kid": "safin-spoofed-kid",
+      "n": "xYFK6_CLLCY9DZ2QE_ro14Br08ODD5aCX0JzJsYfFFrrc3oF7zEb9rluu1FRp8fPbc4fScKsQ56nyy5-r-ZfHMSQESqKRgh77_O32_itsu2z_yYUoDp66qJx_avbnXUm5w1TDiUjDN5xuU8eBeL3DtT9Kj7-tdr60QfScQK3HcYmXMCvW_O87Au6GVHwMZcnyvxudk5dq6OCjZ5TWIBp1sEwdUilXdiIcdzEknE9Y6_Zz-8HkOR6Chu4Pi5bg_Sqqs2f07ZN2xtlSqdCZ2uMtId9od1yIX-bFswfsOGZ2vwh4_AeTAtMyyAY6xLswTxPH4ES9SHxg_z5_XQJ-LUjww",
+      "e": "AQAB"
+    }
+  ]
+}
